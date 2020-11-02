@@ -1,0 +1,2 @@
+Requirements for ShopOwner Module:
+
